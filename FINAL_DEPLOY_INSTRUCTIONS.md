@@ -1,12 +1,12 @@
 # IFS Europe Virtual Education Fair — Final Website Source
 
-**Fair:** Saturday, **28 November 2026**  
+**Fair:** Saturday, **19 December 2026**  
 **Time:** **10 AM – 1 PM IST**  
 **Format:** Online via Zoom; free registration.
 
 ## What's included
 - Corrected date in top ticker, hero, countdown, metadata, registration section, FAQ, popup, both thank-you pages, standalone hero embed and documentation.
-- Countdown now points to `2026-11-28T10:00:00+05:30` (10 AM India time on 28 November 2026).
+- Countdown now points to `2026-12-19T10:00:00+05:30` (10 AM India time on 19 December 2026).
 - 13-country destination cards (without the UK), multi-country registration, five recently updated hero admit cards, slow right-to-left review marquee with hover pause, Trustindex reviews integration, right-side support tabs, post-registration WhatsApp group and OpenAI Ads pixel.
 - Netlify configuration and serverless functions, where previously supplied.
 
